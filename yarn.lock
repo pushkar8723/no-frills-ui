@@ -26,12 +26,12 @@ __metadata:
   linkType: hard
 
 "@axe-core/react@npm:^4.11.0":
-  version: 4.13.0
-  resolution: "@axe-core/react@npm:4.13.0"
+  version: 4.14.1
+  resolution: "@axe-core/react@npm:4.14.1"
   dependencies:
-    axe-core: "npm:~4.13.0"
+    axe-core: "npm:~4.14.1"
     requestidlecallback: "npm:^0.3.0"
-  checksum: 10c0/d1aa8586d3607b6a1ce2c53e1ffec429417206d54fcf0a7557c8f0fa2f026b09699924ff1a28de49b5d768fcc9ae3e7d38252bf2ea7edb2784e378a8f7a845d8
+  checksum: 10c0/d6dc387fd40a31c1c7a14a396bfd771b8aa87aa11c355cf89f250fc849aebe397c8908c7fc253215af98a3e7d84ad495136f48483447919e048ae56e8e555e4b
   languageName: node
   linkType: hard
 
@@ -4825,10 +4825,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"axe-core@npm:~4.13.0":
-  version: 4.13.0
-  resolution: "axe-core@npm:4.13.0"
-  checksum: 10c0/0e3be8be10eea64beddefd3007e1425424ff60c26c5f4d5f748ec48c2825356839c02ad4167fc1f03a6d84ecd82108f49fb2846ab7fe949273787391745561ca
+"axe-core@npm:~4.14.1":
+  version: 4.14.1
+  resolution: "axe-core@npm:4.14.1"
+  checksum: 10c0/6b36ab43136ee603ff56f2f3d8a983b67a6d1e973d59ff61c62be4a3d855641f918595ce8b6d2a52c97dee9a80a3925a35d7a812f3ab3bd48d474fb6ad9080ca
   languageName: node
   linkType: hard
 
