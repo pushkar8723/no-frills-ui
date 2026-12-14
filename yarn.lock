@@ -2925,14 +2925,14 @@ __metadata:
   linkType: hard
 
 "@storybook/addon-webpack5-compiler-swc@npm:^4.0.1":
-  version: 4.0.3
-  resolution: "@storybook/addon-webpack5-compiler-swc@npm:4.0.3"
+  version: 4.0.7
+  resolution: "@storybook/addon-webpack5-compiler-swc@npm:4.0.7"
   dependencies:
     "@swc/core": "npm:^1.13.5"
     swc-loader: "npm:^0.2.6"
   peerDependencies:
-    storybook: ^9.0.0 || ^10.0.0-0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0
-  checksum: 10c0/f748ce4a00f353de2a805b6811cc9af7ab174c7b57e9e88edc5d192b42836a9e499cee5b814fe143613880b4d080fe92db490888a350f2a76db4d73750e8687b
+    storybook: ^0.0.0-0 || ^9.0.0 || ^10.0.0-0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0 || ^11.1.0-0
+  checksum: 10c0/a3dc147a69c040b29e166ecdd152466d749c465b1b8dc573884447a7ee76e04fef04ffc985c085793ba090dc8264adbd65ae0b77ce1b6ec3618cd770d661a8fe
   languageName: node
   linkType: hard
 
