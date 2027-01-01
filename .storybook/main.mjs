@@ -4,7 +4,7 @@ import remarkGfm from 'remark-gfm';
 
 /** @type { import('@storybook/react-webpack5').StorybookConfig } */
 const config = {
-    stories: ['../stories/**/*.stories.tsx', '../stories/**/*.mdx'],
+    stories: ['../stories/**/*.mdx', '../stories/**/*.stories.tsx'],
 
     addons: [
         getAbsolutePath('@storybook/addon-webpack5-compiler-swc'),
