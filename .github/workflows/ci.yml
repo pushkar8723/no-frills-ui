@@ -8,13 +8,19 @@ on:
         branches:
             - main
 
+permissions:
+    contents: read
+
 jobs:
     ci:
+        name: ci (${{ matrix.check-name }})
         runs-on: ubuntu-latest
 
         strategy:
             matrix:
-                node-version: [20.x]
+                include:
+                    - check-name: 20.x
+                      node-version: 22.x
 
         steps:
             - name: Checkout code
